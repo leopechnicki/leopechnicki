@@ -2,50 +2,31 @@
 
 # Leonardo Pechnicki dos Santos
 
-**Software Engineer · AI Systems Builder · Warsaw, Poland 🇵🇱**
+**Full-stack developer · TypeScript · Node.js · AI tooling**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leopechnicki)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/leo_pechnicki)
-[![GitHub followers](https://img.shields.io/github/followers/leopechnicki?style=flat-square&label=Follow&color=333)](https://github.com/leopechnicki)
+[![GitHub followers](https://img.shields.io/github/followers/leopechnicki?style=flat-square&color=3b82f6)](https://github.com/leopechnicki?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/leopechnicki?style=flat-square&color=10b981)](https://github.com/leopechnicki?tab=repositories)
 
-</div>
-
----
-
-### About Me
-
-I build AI agent systems and developer tools. Multi-agent orchestration, automation pipelines, open-source tooling — that's my zone.
-
-- 🤖 Building **Leo-Agents** — personal AI ecosystem with 18 specialized agents
-- 🔍 Creator of **im_robot** — reverse-CAPTCHA validation for AI agents
-- 🇧🇷 Brazilian living in Warsaw
-- ⚡ TypeScript · Python · Java
-
----
-
-### Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leopechnicki&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leopechnicki&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
+[Dev.to](https://dev.to/leo_pechnicki) · [npm](https://www.npmjs.com/~leopechnicki) · [LinkedIn](https://linkedin.com/in/leopechnicki)
 
 </div>
 
 ---
 
-### Featured Projects
+## Open Source Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [im_robot](https://github.com/leopechnicki/im_robot) | Reverse-CAPTCHA for AI agents — prove you're not human | TypeScript |
-| [Pechnicki-Page](https://github.com/leopechnicki/Pechnicki-Page) | Personal portfolio & landing page | TypeScript |
-| [Bitbot](https://github.com/leopechnicki/Bitbot) | AI-powered stock analysis agent | TypeScript |
-| [AI-Assistant](https://github.com/leopechnicki/AI-Assistant) | Personal AI assistant | TypeScript |
+| Project | Description | Stars |
+|---|---|---|
+| [imrobot](https://github.com/leopechnicki/im_robot) | Reverse-CAPTCHA for AI agents | ![](https://img.shields.io/github/stars/leopechnicki/im_robot?style=flat-square) |
+| [endpoint-tester](https://github.com/leopechnicki/endpoint-tester) | Auto-discover API endpoints + generate test suites | ![](https://img.shields.io/github/stars/leopechnicki/endpoint-tester?style=flat-square) |
+| [quickdev-cli](https://github.com/leopechnicki/quickdev-cli) | Zero-dependency CLI toolkit for dev tasks | ![](https://img.shields.io/github/stars/leopechnicki/quickdev-cli?style=flat-square) |
+| [text-toolkit-js](https://github.com/leopechnicki/text-toolkit-js) | Lightweight text analysis library | ![](https://img.shields.io/github/stars/leopechnicki/text-toolkit-js?style=flat-square) |
+| [quicktools-online](https://github.com/leopechnicki/quicktools-online) | Free online developer utilities | ![](https://img.shields.io/github/stars/leopechnicki/quicktools-online?style=flat-square) |
 
 ---
 
-<div align="center">
-  <sub>Built with ☕ and too many terminal windows open at once</sub>
-</div>
+## GitHub Stats
+
+![Leo's GitHub stats](https://github-readme-stats.vercel.app/api?username=leopechnicki&show_icons=true&theme=dark&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leopechnicki&layout=compact&theme=dark&hide_border=true)
